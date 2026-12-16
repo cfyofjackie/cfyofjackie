@@ -2,7 +2,7 @@
 
 我是穿风衣的Jackie，我用 AI 做点有趣的项目。
 
-`find me:` <a href="https://x.com/cfyofjackie"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/readme/x-light.svg" /><img src="./assets/readme/x-light.svg" width="13" height="13" align="absmiddle" alt="X" /></picture></a> · [小红书](https://xhslink.com/o/4qYRyNH2dqD)
+`you can also find me:` [X](https://x.com/cfyofjackie) · [小红书](https://xhslink.com/o/4qYRyNH2dqD)
 
 ---
 
